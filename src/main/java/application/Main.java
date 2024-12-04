@@ -18,7 +18,7 @@ public class Main extends Application {
 	public void start(Stage primaryStage) {
 		try {
 			// Read file fxml and draw interface.
-			FXMLLoader loader = new FXMLLoader(getClass().getResource("/application/Mainpage.fxml"));
+			FXMLLoader loader = new FXMLLoader(getClass().getResource("/Mainpage.fxml"));
 			Parent root = loader.load();
 			controllerhandle=(MyController)loader.getController();
 			primaryStage.setTitle("Motorola");
