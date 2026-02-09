@@ -10,3 +10,12 @@ PowerLevel ID 05
 May 25, 2019 connection establish
 Fed 24, 2024 Adding mvn into porject  
 Can be build and clean with the maven in Java 8  
+## Go-based interface
+A lightweight Go web interface now mirrors the MotoTRBO XCMP controls for a fully Go-based UI experience.
+
+### Run the Go UI
+```bash
+cd go-app
+go run ./
+```
+Then open http://localhost:8080 in a browser.

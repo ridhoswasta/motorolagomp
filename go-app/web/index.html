@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MotoTRBO XCMP Go Console</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <h1 class="brand">MotoTRBO<br />XCMP</h1>
+        <nav class="actions">
+          <button data-action="ESN">ESN</button>
+          <button data-action="Model Number">Model Number</button>
+          <button data-action="Serial Number">Serial Number</button>
+          <button data-action="STUN">STUN</button>
+          <button data-action="Call Request">Call Request</button>
+          <button data-action="Emergency Control">Emergency Control</button>
+          <button data-action="UnStun">UnStun</button>
+          <button data-action="Remote Monitor">Remote Monitor</button>
+          <button data-action="RSSI">RSSI</button>
+          <button data-action="Immediate Location">Immediate Location</button>
+          <button data-action="Map">Map</button>
+          <button data-action="Add Marker">Add Marker</button>
+          <button data-action="User List">User List</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="header">
+          <div>
+            <p class="label">Target ID</p>
+            <input id="target-id" type="text" placeholder="Radio ID" />
+          </div>
+          <div class="status">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <span id="status-text">Ready for commands</span>
+          </div>
+        </header>
+
+        <section class="panel">
+          <h2>Command Log</h2>
+          <textarea id="log" readonly placeholder="Results will appear here..."></textarea>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
